@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recicla + | Transformando lixo em recompensas</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">Recicla <span>+</span></div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#proposta">Proposta</a></li>
+            <li><a href="#como-funciona">Como Funciona</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <div class="hero-content">
+            <h1>"Transformamos seu lixo em desconto e dados que salvam o planeta."</h1>
+            <p>Ganhe R$ 0,50 em cupons a cada 1kg de plástico reciclado.</p>
+            <button class="btn-main" onclick="scrollParaSeçao('#proposta')">Saiba Mais</button>
+        </div>
+    </header>
+
+    <section id="proposta">
+        <h2>Nossa Solução</h2>
+        <div class="container-cards">
+            <div class="card">
+                <i class="fas fa-home"></i>
+                <h3>Para o Morador</h3>
+                <p>Gamificação e descontos reais no mercado. Reciclar nunca foi tão gratificante.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-building"></i>
+                <h3>Para o Condomínio</h3>
+                <p>Aumente sua nota ESG e reduza custos com lixo orgânico sem esforço.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Para Empresas</h3>
+                <p>Dados de impacto ambiental verificados e marketing verde de alto impacto.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: COMO FUNCIONA -->
+    <section id="como-funciona">
+        <div class="section-title">
+            <h2>Como Funciona</h2>
+            <p>Siga o passo a passo e comece a lucrar com sua reciclagem</p>
+        </div>
+        <div class="timeline">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h3>Separe e Pese</h3>
+                <p>Leve seu plástico até a lixeira inteligente Recicla +. Ela pesa o material automaticamente.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h3>Escaneie o QR Code</h3>
+                <p>Abra nosso App e escaneie o código na tela da lixeira para identificar sua conta.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h3>Ganhe Recompensas</h3>
+                <p>O crédito (R$ 0,50/kg) cai na hora na sua carteira digital para usar em parceiros como Pão de Açúcar e iFood.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: CONTATO -->
+    <section id="contato">
+        <div class="container-contato">
+            <div class="info-contato">
+                <h2>Contato</h2>
+                <p>Tem interesse em instalar a Recicla + no seu condomínio ou empresa?</p>
+                <ul>
+                    <li><i class="fab fa-whatsapp"></i> (11) 99999-9999</li>
+                    <li><i class="fas fa-envelope"></i> contato@reciclamais.com.br</li>
+                    <li><i class="fas fa-map-marker-alt"></i> São Paulo, SP - Hub de Inovação</li>
+                </ul>
+                <div class="redes-sociais">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            
+
+    <section id="calculadora">
+        <div class="calc-container">
+            <h2>Simule seus Ganhos</h2>
+            <p>Quantos quilos de plástico você recicla por mês?</p>
+            <input type="number" id="peso-plastico" placeholder="Ex: 5kg">
+            <button onclick="calcularRecompensa()">Calcular Cupom</button>
+            <h3 id="resultado-calc"></h3>
+        </div>
+    </section>
+
+    <div class="form-contato">
+                <form>
+                    <input type="text" placeholder="Nome completo" required>
+                    <input type="email" placeholder="E-mail corporativo" required>
+                    <select>
+                        <option value="">Tipo de interesse</option>
+                        <option value="condominio">Sou Síndico / Condomínio</option>
+                        <option value="empresa">Quero dados ESG para minha Empresa</option>
+                        <option value="parceiro">Quero ser um Parceiro de Recompensa</option>
+                    </select>
+                    <textarea placeholder="Sua mensagem" rows="5"></textarea>
+                    <button type="submit" class="btn-main">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Recicla +. Unindo tecnologia e sustentabilidade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
